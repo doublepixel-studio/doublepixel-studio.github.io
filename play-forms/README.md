@@ -38,7 +38,8 @@ OAuth that optional question must stay empty, so its value was removed from this
 BOLTIGO (`com.doublepixel.boltigo`), 2026-11-20, the Google Play **closed-testing** build 0.16.2 (19): no ads, no
 purchases, no analytics, no push messaging (Firebase Cloud Messaging not packaged), no free-text names. Matches
 <https://doublepixel-studio.github.io/boltigo/privacy-policy.html> and `boltigo/delete-account.html` (published
-2026-11-20). Made from Toy Flyers' file (same 782 rows and ids) with every answer set again. **Not filed yet.**
+2026-11-20). Made from Toy Flyers' file (same 782 rows and ids) with every answer set again. **Filed on 2026-11-20** through the API (HTTP 204). Play
+required `PSL_ACM_SPECIFY` (the description of the "Other" account creation) on the first try.
 
 - Encrypted in transit: yes. Account creation: **Other** (the game creates an anonymous Firebase Authentication account
   automatically; treated as an account under Play's account-deletion policy). Account deletion URL and data deletion
