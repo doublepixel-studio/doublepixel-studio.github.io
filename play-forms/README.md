@@ -32,3 +32,27 @@ OAuth that optional question must stay empty, so its value was removed from this
     App functionality and Developer communications (push notifications).
 - Not declared: crash logs (no crash reporter), precise location, contacts, messages (no chat: six preset emoji faces
   only), photos, files.
+
+## data-safety-boltigo.csv
+
+BOLTIGO (`com.doublepixel.boltigo`), 2026-11-20, the Google Play **closed-testing** build 0.16.2 (19): no ads, no
+purchases, no analytics, no push messaging (Firebase Cloud Messaging not packaged), no free-text names. Matches
+<https://doublepixel-studio.github.io/boltigo/privacy-policy.html> and `boltigo/delete-account.html` (published
+2026-11-20). Made from Toy Flyers' file (same 782 rows and ids) with every answer set again. **Not filed yet.**
+
+- Encrypted in transit: yes. Account creation: **Other** (the game creates an anonymous Firebase Authentication account
+  automatically; treated as an account under Play's account-deletion policy). Account deletion URL and data deletion
+  URL: `boltigo/delete-account.html`; in the game: Settings > Your online data > Delete my online data (deletes the data
+  and the Firebase account; the server keeps nothing linked to it). `PSL_HAS_OUTSIDE_APP_ACCOUNTS` left empty.
+- Collected only (Firebase is a service provider), not shared, not ephemeral, required:
+  - App activity: Other actions (Daily Reward claims, challenge attempts and results, leaderboard entries): App
+    functionality.
+  - Device or other IDs (the anonymous Firebase Authentication ID; the IP address Firebase Authentication logs for
+    abuse prevention; the App Check / Play Integrity attestation of the copy): App functionality; Fraud prevention,
+    security, and compliance.
+  - App info and performance: Diagnostics (the Firebase SDK user agent: OS version, device model and brand, installer,
+    SDK versions): App functionality.
+- Not collected: name or any free text, email, location, push tokens, crash logs, purchase history.
+- Sources checked 2026-11-20: firebase.google.com/docs/android/play-data-disclosure (App Check, Authentication, Firebase
+  user agent; no Installations ID in this build), developer.android.com/google/play/integrity/terms (Data safety).
+- A version that adds ads, purchases, push, names or analytics needs a new file (and policy) first.

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How the mobile game BOLTIGO handles information.">
+<title>BOLTIGO – Privacy Policy</title>
+<style>
+  :root{--ink:#0A0F24;--ink2:#18234F;--energy:#3EE6F4;--sun:#FFD23F;--paper:#F5F7FD;
+        --text:#2A3158;--muted:#5C628F;--link:#1A5FD0;--line:#E3E5F5}
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(160deg,#EEF0FB,#E2E5F7);color:var(--ink);
+       font:16px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:34px 16px}
+  .card{max-width:780px;margin:0 auto 28px;background:#FFFFFF;border-radius:22px;overflow:hidden;
+        box-shadow:0 16px 46px rgba(10,15,36,.16)}
+  .hero{background:linear-gradient(135deg,var(--ink),var(--ink2));color:var(--paper);padding:36px 36px 30px;
+        border-bottom:4px solid var(--energy)}
+  .hero h1{margin:0;font-size:28px;letter-spacing:.2px}
+  .hero .sub{margin-top:8px;font-size:14px;color:var(--energy)}
+  .hero .switch{margin-top:12px;font-size:14px}
+  .hero .switch a{color:var(--paper);text-decoration:underline}
+  .body{padding:26px 36px 34px}
+  .body h2{font-size:18px;margin:28px 0 6px;color:var(--ink);border-inline-start:4px solid var(--sun);padding-inline-start:11px}
+  .body p,.body li{color:var(--text)}
+  .note{background:#EEF9FD;border:1px solid #C5EEF9;border-radius:14px;padding:14px 18px;margin:18px 0}
+  a{color:var(--link)}
+  .foot{max-width:780px;margin:0 auto;color:var(--muted);font-size:13px;text-align:center}
+  @media (max-width:520px){.hero{padding:28px 22px 24px}.body{padding:20px 22px 28px}}
+</style>
+</head>
+<body>
+
+<div class="card" id="en">
+  <div class="hero">
+    <h1>Privacy Policy</h1>
+    <div class="sub">BOLTIGO · DoublePixel Studio · Last updated 20 November 2026</div>
+    <div class="switch"><a href="#he">עברית ↓</a></div>
+  </div>
+  <div class="body">
+    <div class="note"><strong>In short:</strong> BOLTIGO keeps your progress on your device. You never sign in and we never
+      ask for your name, email or contacts. When the game goes online it uses a random game ID on Google Firebase for the
+      Daily Reward, challenges and leaderboards. This test version has no ads, no purchases, no analytics and no push
+      messaging. You can delete your online account and its data at any time.</div>
+
+    <p>BOLTIGO (the "Game") is made and published by Bar Sagiv, an independent developer in Israel, under the studio name
+      DoublePixel Studio ("we", "us"). On Google Play the developer is shown as DoublePixel Studio. Bar Sagiv is
+      responsible for this information.</p>
+
+    <h2>1. On your phone</h2>
+    <p>The game saves your progress, coins, collection and settings in the app's private storage. Removing the game removes
+      them, but not your online account (delete that first, see section 3).</p>
+
+    <h2>2. Your anonymous online account and its data</h2>
+    <p>The first time the game starts with an internet connection it creates an anonymous account with Google Firebase
+      Authentication: a random ID with no name, email or phone number attached. With that ID our server stores only the
+      following, in Google Cloud Firestore in the United States (multi-region "nam5"), through Google Cloud Functions running
+      in the United States (us-central1):</p>
+    <ul>
+      <li><strong>Test enrolment:</strong> that this game ID joined the BOLTIGO test, the game version, and whether Google
+        Play confirmed the copy was genuine.</li>
+      <li><strong>Deletion recovery:</strong> a one-way fingerprint (SHA-256 hash) of the recovery key your phone made for
+        deleting your account by email. The key itself stays on your phone and is never sent to us unless you send it.</li>
+      <li><strong>Daily Reward:</strong> which days you claimed.</li>
+      <li><strong>Daily and weekly challenges:</strong> your attempts and results (boards solved, tries, bolts used, and when
+        you submitted) and your leaderboard entries. Leaderboards show every player as "Player" with a short tag made from
+        their game ID; this test version has no way to enter a name or any other text.</li>
+    </ul>
+    <p>Reminders, if you allow them, are local notifications scheduled on your phone. This test version has no push
+      messaging and sends nothing about notifications to our server.</p>
+    <p><strong>What Google processes for us.</strong> Firebase Authentication, which Google runs only from data centres in the
+      United States, receives your IP address and the device's user-agent information to keep sign-in secure; Google keeps
+      the logged IP addresses for a few weeks. To protect the server from fake requests, Firebase App Check asks Google Play
+      Integrity whether a request comes from a genuine copy of the game installed from Google Play: Google Play checks the
+      game's package, version and signing certificate, its Google Play licence status and an attestation from Google Play
+      services on your device, and returns a verdict; App Check does not keep this attestation material, and Google may
+      process these checks in any of its data centres. Firebase software also sends Google basic device information (OS
+      version, device model and brand, the store the game came from, SDK versions). Google acts as our data processor under
+      its own terms and policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>) and relies on
+      the EU-U.S. Data Privacy Framework for transfers to the United States.</p>
+    <p>We do not sell or share this data. It stays until you delete it or ask us to, and at the latest until the closed test
+      ends: within 90 calendar days after the closed-test end date we delete all data of BOLTIGO's closed-test participants
+      (their online data, recovery-key fingerprints and anonymous Firebase Authentication accounts). Closed-test end date:
+      <strong>not set yet</strong>; we will publish it here when we end the test.</p>
+
+    <h2>3. Deleting your account and data</h2>
+    <p>In the game, open Settings → Your online data → Delete my online data. This deletes all the online data listed above
+      and the anonymous Firebase Authentication account itself; nothing linked to it stays on our server, and Google removes
+      the deleted account from its Firebase Authentication systems within 180 days. To ask by email instead, you need the
+      private recovery key shown in the same Settings card (the public Player ID is not enough), as explained on
+      <a href="delete-account.html">doublepixel-studio.github.io/boltigo/delete-account.html</a>; we reply within one month.</p>
+
+    <h2>4. No ads, no purchases, no analytics in this test version</h2>
+    <p>This version contains no advertising SDK, no in-app purchases, and no analytics or crash-reporting tools. Gameplay
+      statistics stay on your phone.</p>
+
+    <h2>5. Reminders</h2>
+    <p>If you allow notifications, the game schedules local reminders on your phone and respects the quiet hours you set.
+      You can turn them off in Settings or in your phone's settings.</p>
+
+    <h2>6. Testing programme</h2>
+    <p>If you join a BOLTIGO test through Google Play, Google manages your enrolment under its own policies; we see only what
+      Google Play shows developers about testers. If you send us feedback by email or through a testing community, we
+      receive what you choose to send and use it only to answer you and to improve the game. You can ask us to delete it
+      at any time.</p>
+
+    <h2>7. Children</h2>
+    <p>BOLTIGO is a general-audience game, not directed at children under 13.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>Before a version adds ads, purchases, analytics or new online features, we will update this policy and change the
+      date above.</p>
+
+    <h2>9. Contact</h2>
+    <p>DoublePixel Studio (Bar Sagiv) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a></p>
+  </div>
+</div>
+
+<div class="card" id="he" dir="rtl" lang="he">
+  <div class="hero">
+    <h1>מדיניות פרטיות</h1>
+    <div class="sub"><bdi>BOLTIGO</bdi> · <bdi>DoublePixel Studio</bdi> · עודכן לאחרונה ב-20 בנובמבר 2026</div>
+    <div class="switch"><a href="#en">English ↑</a></div>
+  </div>
+  <div class="body">
+    <div class="note"><strong>בקצרה:</strong> <bdi>BOLTIGO</bdi> שומר את ההתקדמות שלכם במכשיר. אין התחברות, ואנחנו לא מבקשים
+      שם, מייל או אנשי קשר. כשהמשחק מתחבר לאינטרנט הוא משתמש במזהה משחק אקראי ב-<bdi>Google Firebase</bdi> עבור הפרס היומי,
+      האתגרים וטבלאות המובילים. בגרסת הבדיקה הזו אין פרסומות, אין רכישות, אין אנליטיקה ואין הודעות פוש. אפשר למחוק את החשבון
+      המקוון והמידע שלו בכל עת.</div>
+
+    <p><bdi>BOLTIGO</bdi> ("המשחק") פותח ומפורסם על ידי בר שגיב, מפתח עצמאי בישראל, תחת שם הסטודיו <bdi>DoublePixel Studio</bdi>
+      ("אנחנו"). ב-<bdi>Google Play</bdi> המפתח מוצג בשם <bdi>DoublePixel Studio</bdi>. בר שגיב אחראי למידע הזה.</p>
+
+    <h2>1. בטלפון שלכם</h2>
+    <p>המשחק שומר את ההתקדמות, המטבעות, האוסף וההגדרות באחסון הפרטי של האפליקציה. מחיקת המשחק מוחקת אותם, אבל לא את החשבון
+      המקוון (מחקו אותו קודם, ראו סעיף 3).</p>
+
+    <h2>2. החשבון המקוון האנונימי והמידע שלו</h2>
+    <p>בפעם הראשונה שהמשחק עולה עם חיבור לאינטרנט הוא יוצר חשבון אנונימי ב-<bdi>Google Firebase Authentication</bdi>: מזהה
+      אקראי בלי שם, מייל או מספר טלפון. עם המזהה הזה השרת שלנו שומר רק את הפרטים הבאים, ב-<bdi>Google Cloud Firestore</bdi>
+      בארצות הברית (אזור מרובה <bdi>"nam5"</bdi>), דרך <bdi>Google Cloud Functions</bdi> שפועל בארצות הברית (<bdi>us-central1</bdi>):</p>
+    <ul>
+      <li><strong>הרשמה לבדיקה:</strong> שמזהה המשחק הזה הצטרף לבדיקת <bdi>BOLTIGO</bdi>, גרסת המשחק, והאם <bdi>Google Play</bdi>
+        אישר שהעותק מקורי.</li>
+      <li><strong>שחזור מחיקה:</strong> טביעה חד-כיוונית (גיבוב <bdi>SHA-256</bdi>) של מפתח השחזור שהטלפון יצר כדי למחוק את החשבון
+        במייל. המפתח עצמו נשאר בטלפון ולא נשלח אלינו אלא אם תשלחו אותו.</li>
+      <li><strong>פרס יומי:</strong> באילו ימים אספתם.</li>
+      <li><strong>אתגרים יומיים ושבועיים:</strong> הניסיונות והתוצאות (לוחות שנפתרו, ניסיונות, ברגים שהוסרו ומתי שלחתם) והרישומים
+        שלכם בטבלאות המובילים. בטבלאות המובילים כל שחקן מוצג כ-<bdi>"Player"</bdi> עם תג קצר שנוצר ממזהה המשחק שלו; בגרסת הבדיקה
+        הזו אין אפשרות להזין שם או טקסט כלשהו.</li>
+    </ul>
+    <p>תזכורות, אם אישרתם אותן, הן התראות מקומיות שמתוזמנות בטלפון. בגרסת הבדיקה הזו אין הודעות פוש, ושום דבר על התראות לא נשלח
+      לשרת שלנו.</p>
+    <p><strong>מה <bdi>Google</bdi> מעבדת עבורנו.</strong> <bdi>Firebase Authentication</bdi>, ש-<bdi>Google</bdi> מפעילה רק ממרכזי
+      נתונים בארצות הברית, מקבל את כתובת ה-IP ומידע ה-<bdi>user-agent</bdi> של המכשיר כדי לשמור על אבטחת ההתחברות;
+      <bdi>Google</bdi> שומרת את כתובות ה-IP שנרשמו כמה שבועות. כדי להגן על השרת מבקשות מזויפות, <bdi>Firebase App Check</bdi>
+      שואל את <bdi>Google Play Integrity</bdi> אם הבקשה מגיעה מעותק מקורי של המשחק שהותקן מ-<bdi>Google Play</bdi>:
+      <bdi>Google Play</bdi> בודק את חבילת המשחק, הגרסה ותעודת החתימה, את סטטוס הרישיון ב-<bdi>Google Play</bdi> ואישור משירותי
+      <bdi>Google Play</bdi> במכשיר, ומחזיר תשובה; <bdi>App Check</bdi> לא שומר את חומר האישור הזה, ו-<bdi>Google</bdi> עשויה לעבד
+      את הבדיקות האלה בכל אחד ממרכזי הנתונים שלה. תוכנת <bdi>Firebase</bdi> גם שולחת ל-<bdi>Google</bdi> מידע בסיסי על המכשיר (גרסת
+      מערכת ההפעלה, דגם ויצרן, החנות שממנה הותקן המשחק, גרסאות ה-<bdi>SDK</bdi>). <bdi>Google</bdi> פועלת כמעבדת המידע שלנו לפי
+      התנאים והמדיניות שלה (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>) ומסתמכת על
+      <bdi>EU-U.S. Data Privacy Framework</bdi> להעברות לארצות הברית.</p>
+    <p>אנחנו לא מוכרים ולא משתפים את המידע הזה. הוא נשמר עד שתמחקו אותו או תבקשו מאיתנו, ולכל המאוחר עד סוף בדיקת הגרסה הסגורה: תוך
+      90 ימים קלנדריים מתאריך סיום הבדיקה הסגורה אנחנו מוחקים את כל המידע של משתתפי הבדיקה הסגורה של <bdi>BOLTIGO</bdi> (המידע
+      המקוון שלהם, טביעות האצבע של מפתחות השחזור והחשבונות האנונימיים ב-<bdi>Firebase Authentication</bdi>). תאריך סיום הבדיקה
+      הסגורה: <strong>טרם נקבע</strong>; נפרסם אותו כאן כשנסיים את הבדיקה.</p>
+
+    <h2>3. מחיקת החשבון והמידע</h2>
+    <p>במשחק, פתחו <bdi>Settings ← Your online data ← Delete my online data</bdi>. הפעולה מוחקת את כל המידע המקוון שמפורט למעלה
+      ואת החשבון האנונימי ב-<bdi>Firebase Authentication</bdi> עצמו; שום דבר שקשור אליו לא נשאר בשרת שלנו, ו-<bdi>Google</bdi>
+      מסירה את החשבון שנמחק ממערכות <bdi>Firebase Authentication</bdi> תוך 180 יום. כדי לבקש במייל, צריך את מפתח השחזור הפרטי
+      (<bdi>Recovery key</bdi>) שמופיע באותו כרטיס בהגדרות (מזהה השחקן הציבורי לא מספיק), כמוסבר ב-<a href="delete-account.html">doublepixel-studio.github.io/boltigo/delete-account.html</a>;
+      נענה תוך חודש.</p>
+
+    <h2>4. בגרסת הבדיקה הזו: בלי פרסומות, בלי רכישות, בלי אנליטיקה</h2>
+    <p>בגרסה הזו אין ערכת פרסום, אין רכישות בתוך המשחק, ואין כלי אנליטיקה או דיווח קריסות. סטטיסטיקות המשחק נשארות בטלפון.</p>
+
+    <h2>5. תזכורות</h2>
+    <p>אם אישרתם התראות, המשחק מתזמן תזכורות מקומיות בטלפון ומכבד את שעות השקט שקבעתם. אפשר לכבות אותן בהגדרות המשחק או בהגדרות
+      הטלפון.</p>
+
+    <h2>6. תוכנית הבדיקות</h2>
+    <p>אם הצטרפתם לבדיקה של <bdi>BOLTIGO</bdi> דרך <bdi>Google Play</bdi>, ההרשמה מנוהלת על ידי <bdi>Google</bdi> לפי המדיניות שלה;
+      אנחנו רואים רק את מה ש-<bdi>Google Play</bdi> מציג למפתחים על בודקים. משוב ששלחתם לנו במייל או דרך קהילת בודקים משמש רק כדי
+      לענות לכם ולשפר את המשחק, ואפשר לבקש למחוק אותו בכל עת.</p>
+
+    <h2>7. ילדים</h2>
+    <p><bdi>BOLTIGO</bdi> הוא משחק לקהל הרחב, לא מיועד לילדים מתחת לגיל 13.</p>
+
+    <h2>8. שינויים במדיניות</h2>
+    <p>לפני שגרסה תוסיף פרסומות, רכישות, אנליטיקה או תכונות מקוונות חדשות, נעדכן את המדיניות ונשנה את התאריך למעלה.</p>
+
+    <h2>9. יצירת קשר</h2>
+    <p><bdi>DoublePixel Studio</bdi> (בר שגיב) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a></p>
+  </div>
+</div>
+
+<p class="foot">© 2026 DoublePixel Studio · BOLTIGO</p>
+</body>
+</html>
