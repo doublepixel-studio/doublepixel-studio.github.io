@@ -33,108 +33,164 @@
 <div class="card" id="en">
   <div class="hero">
     <h1>Privacy Policy</h1>
-    <div class="sub">RouteBots · DoublePixel Studio · Last updated [DATE OF PUBLICATION]</div>
+    <div class="sub">RouteBots · DoublePixel Studio · Last updated 27 November 2026</div>
     <div class="switch"><a href="#he">עברית ↓</a></div>
   </div>
   <div class="body">
-    <div class="note"><strong>In short:</strong> RouteBots keeps your progress on your device. You never sign in.
-      Test versions show Google test ads; where the law requires it, you are asked for consent first. The game has
-      no analytics, no purchases and no account.</div>
+    <div class="note"><strong>In short:</strong> RouteBots is free and you never sign in. The game creates an anonymous
+      account (no name, no email) so your progress, daily rewards and purchases are kept safe on our server. It shows
+      ads from Google; where the law requires it, you are asked for consent first, and RouteBots never asks to track
+      you across other apps. Anonymous usage statistics help us improve the levels. You can ask us to delete your data
+      at any time.</div>
 
     <p>RouteBots (the "Game") is made and published by Bar Sagiv, an independent developer in Israel, under the
-      studio name DoublePixel Studio ("we", "us"). On Google Play the developer is shown as DoublePixel Studio.
-      Bar Sagiv is responsible for this information.</p>
+      studio name DoublePixel Studio ("we", "us"). On Google Play the developer is shown as DoublePixel Studio, and on
+      the App Store the seller is Bar Sagiv. Bar Sagiv is responsible for this information.</p>
 
     <h2>1. On your phone</h2>
-    <p>The game saves your progress, discoveries, collection and settings in the app's private storage. It has no
-      cloud save and no account: removing the game removes your progress.</p>
+    <p>The game saves your progress, discoveries, collection, weekly challenge scores and settings in the app's
+      private storage.</p>
 
-    <h2>2. Advertising in test versions</h2>
-    <p>Test versions of RouteBots (Google Play testing, TestFlight) show <strong>test ads</strong> from Google AdMob
-      (Google Mobile Ads SDK), never real advertisers: an optional video you choose to watch for a hint or a bonus.
-      To show and measure ads, Google may collect your device's advertising identifier (on Android the advertising
-      ID; on iOS only if you allowed tracking, which RouteBots never asks for), your approximate location from your
-      IP address, ad interactions and diagnostics. In regions that require it (such as the EEA, the UK and
-      Switzerland) you are asked for consent through Google's consent form before any ad is requested, and you can
-      change your choice in Settings → PRIVACY CHOICES. Google's policy:
-      <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+    <h2>2. Anonymous account and cloud copy</h2>
+    <p>When you play, the game signs in to an <strong>anonymous account</strong> with Google Firebase (Authentication,
+      Cloud Functions and Firestore, stored in the United States). It holds a random player ID, a copy of your game
+      progress, the state of your daily rewards, and a record of what you have bought, so that rewards and purchases are
+      checked by our server and cannot be lost or claimed twice. We do not ask for or store your name, email, contacts or
+      precise location. Your Player ID is shown at the bottom of Settings. Because the account is anonymous, a new phone
+      or a reinstall starts a new account; purchases can be restored with the App Store's restore option.</p>
 
-    <h2>3. No account, no server, no analytics</h2>
-    <p>RouteBots does not send your progress or gameplay to us or to anyone else. It contains no analytics or
-      crash-reporting tools and no in-app purchases.</p>
+    <h2>3. Advertising</h2>
+    <p>RouteBots shows ads from <strong>Google AdMob</strong> (Google Mobile Ads SDK): optional videos you choose to
+      watch for a hint, bonus salvage or a free supply drop, and ads between some levels (none if you buy Remove Ads). To show and measure ads, Google may collect
+      device identifiers (app- or developer-scoped identifiers; on iOS the advertising identifier only if you allowed
+      tracking, which RouteBots never asks for), your approximate location derived from your IP address, ad interactions,
+      and performance and crash data of its SDK. In regions that require it (such as the EEA, the UK and Switzerland, and
+      US states with privacy laws) you are asked through Google's consent form before personalised ads, and you can
+      change your choice at any time in Settings → PRIVACY CHOICES. Without consent you may see non-personalised ads.
+      Google's policy: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
-    <h2>4. Reminders</h2>
-    <p>If you turn on reminders, the game schedules local notifications on your phone. Nothing leaves the device.</p>
+    <h2>4. Usage statistics</h2>
+    <p>We use <strong>Aptabase</strong>, a privacy-focused analytics service, to count anonymous events such as levels
+      started and completed, shop visits, rewards claimed and purchase outcomes, together with the app version, operating
+      system, language and approximate country. It uses no advertising identifiers and no names, and we use it only
+      where the consent rules of your region allow it.</p>
 
-    <h2>5. Testing programme</h2>
+    <h2>5. In-app purchases</h2>
+    <p>Purchases are processed by Apple (or Google on Android). We never see your payment details. Our server receives
+      the store's signed transaction to verify it, and records the item against your anonymous account so it is granted
+      once and can be restored.</p>
+
+    <h2>6. Our other games</h2>
+    <p>Settings shows a list of DoublePixel's other games, downloaded with their icons from our website
+      (doublepixel-studio.github.io, hosted by GitHub). The request carries nothing about you; like any website, the
+      hosting service sees your IP address in order to answer.</p>
+
+    <h2>7. Reminders</h2>
+    <p>If you turn on reminders, the game schedules local notifications on your phone (nothing leaves the device for
+      these). For the daily reward reminder it also registers your phone for push notifications: your phone's push
+      token (issued by Apple and Firebase Cloud Messaging), a random install number, your time-zone offset, quiet hours
+      and whether reminders are on are stored with your anonymous account, so our server can send at most one reminder a
+      day when a reward is waiting. Turning reminders off in Settings, or notifications off in your phone's settings,
+      stops them; the token is deleted when it stops working or with your account.</p>
+
+    <h2>8. Keeping and deleting your data</h2>
+    <p>We keep your anonymous account and its data while you play. To delete it, email us the Player ID shown at the
+      bottom of Settings; we delete the account and its game data within 30 days, except records we must keep by law
+      (for example of purchases). Removing the game deletes the data on your phone.</p>
+
+    <h2>9. Testing programme</h2>
     <p>If you join a RouteBots test through Google Play or TestFlight, Google or Apple manages your enrolment under its
-      own policies; we see only what the store shows developers about testers. If you send us feedback by email or
-      through a testing community, we receive what you choose to send and use it only to answer you and to fix the
-      game. You can ask us to delete it at any time.</p>
+      own policies. Feedback you send us is used only to answer you and fix the game.</p>
 
-    <h2>6. Children</h2>
+    <h2>10. Children</h2>
     <p>RouteBots is a general-audience game, not directed at children. It never asks for a name, email, contacts or
-      location.</p>
+      precise location.</p>
 
-    <h2>7. Changes to this policy</h2>
-    <p>Before a version adds real ads, analytics, accounts, purchases or online features, we will update this policy
-      and change the date above.</p>
+    <h2>11. Changes to this policy</h2>
+    <p>If a version changes what the game collects, we update this policy and the date above first.</p>
 
-    <h2>8. Contact</h2>
-    <p>DoublePixel Studio (Bar Sagiv) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a></p>
+    <h2>12. Contact</h2>
+    <p>DoublePixel Studio (Bar Sagiv) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a> ·
+      <a href="./">RouteBots support</a></p>
   </div>
 </div>
 
 <div class="card" id="he" dir="rtl" lang="he">
   <div class="hero">
     <h1>מדיניות פרטיות</h1>
-    <div class="sub"><bdi>RouteBots</bdi> · <bdi>DoublePixel Studio</bdi> · עודכן לאחרונה ב-[תאריך הפרסום]</div>
+    <div class="sub"><bdi>RouteBots</bdi> · <bdi>DoublePixel Studio</bdi> · עודכן לאחרונה ב-27 בנובמבר 2026</div>
     <div class="switch"><a href="#en">English ↑</a></div>
   </div>
   <div class="body">
-    <div class="note"><strong>בקצרה:</strong> <bdi>RouteBots</bdi> שומר את ההתקדמות שלכם במכשיר. אין התחברות. גרסאות בדיקה
-      מציגות פרסומות בדיקה של <bdi>Google</bdi>; במקומות שבהם החוק מחייב, תתבקשו קודם להסכים. אין במשחק אנליטיקה,
-      רכישות או חשבון.</div>
+    <div class="note"><strong>בקצרה:</strong> <bdi>RouteBots</bdi> חינמי ואין צורך להתחבר. המשחק יוצר חשבון אנונימי (בלי
+      שם ובלי מייל) כדי שההתקדמות, הפרסים היומיים והרכישות יישמרו בבטחה בשרת שלנו. המשחק מציג פרסומות של
+      <bdi>Google</bdi>; במקומות שבהם החוק מחייב, תתבקשו קודם להסכים, ו-<bdi>RouteBots</bdi> לעולם לא מבקש לעקוב אחריכם
+      באפליקציות אחרות. סטטיסטיקת שימוש אנונימית עוזרת לנו לשפר את השלבים. אפשר לבקש מאיתנו למחוק את המידע בכל עת.</div>
 
     <p><bdi>RouteBots</bdi> ("המשחק") פותח ומפורסם על ידי בר שגיב, מפתח עצמאי בישראל, תחת שם הסטודיו
-      <bdi>DoublePixel Studio</bdi> ("אנחנו"). ב-<bdi>Google Play</bdi> המפתח מוצג בשם <bdi>DoublePixel Studio</bdi>. בר שגיב
-      אחראי למידע הזה.</p>
+      <bdi>DoublePixel Studio</bdi> ("אנחנו"). ב-<bdi>Google Play</bdi> המפתח מוצג בשם <bdi>DoublePixel Studio</bdi>,
+      וב-<bdi>App Store</bdi> המוכר הוא <bdi>Bar Sagiv</bdi>. בר שגיב אחראי למידע הזה.</p>
 
     <h2>1. בטלפון שלכם</h2>
-    <p>המשחק שומר את ההתקדמות, התגליות, האוסף וההגדרות באחסון הפרטי של האפליקציה. אין שמירה בענן ואין חשבון: מחיקת
-      המשחק מוחקת את ההתקדמות.</p>
+    <p>המשחק שומר את ההתקדמות, התגליות, האוסף, תוצאות האתגר השבועי וההגדרות באחסון הפרטי של האפליקציה.</p>
 
-    <h2>2. פרסומות בגרסאות בדיקה</h2>
-    <p>גרסאות בדיקה של <bdi>RouteBots</bdi> (בדיקות ב-<bdi>Google Play</bdi>, <bdi>TestFlight</bdi>) מציגות <strong>פרסומות
-      בדיקה</strong> של <bdi>Google AdMob</bdi> (<bdi>Google Mobile Ads SDK</bdi>), אף פעם לא מפרסמים אמיתיים: סרטון רשות
-      שבוחרים לצפות בו תמורת רמז או בונוס. כדי להציג ולמדוד פרסומות, <bdi>Google</bdi> עשויה לאסוף את מזהה הפרסום של
-      המכשיר (באנדרואיד מזהה הפרסום; ב-iOS רק אם אישרתם מעקב, ו-<bdi>RouteBots</bdi> לעולם לא מבקש זאת), מיקום משוער לפי
-      כתובת ה-IP, אינטראקציות עם פרסומות ונתוני אבחון. באזורים שבהם הדבר נדרש (למשל האיחוד האירופי, בריטניה ושווייץ)
-      תתבקשו להסכים בטופס ההסכמה של <bdi>Google</bdi> לפני כל בקשת פרסומת, ואפשר לשנות את הבחירה ב-<bdi>Settings ← PRIVACY
-      CHOICES</bdi>. מדיניות <bdi>Google</bdi>:
+    <h2>2. חשבון אנונימי ועותק בענן</h2>
+    <p>כשאתם משחקים, המשחק מתחבר ל<strong>חשבון אנונימי</strong> ב-<bdi>Google Firebase</bdi> (<bdi>Authentication</bdi>,
+      <bdi>Cloud Functions</bdi> ו-<bdi>Firestore</bdi>, שמאוחסנים בארצות הברית). החשבון כולל מזהה שחקן אקראי, עותק של
+      ההתקדמות, מצב הפרסים היומיים ורישום של מה שקניתם, כך שהשרת שלנו בודק פרסים ורכישות והם לא יכולים ללכת לאיבוד או
+      להיתבע פעמיים. אנחנו לא מבקשים ולא שומרים שם, מייל, אנשי קשר או מיקום מדויק. מזהה השחקן מופיע בתחתית מסך ההגדרות.
+      מכיוון שהחשבון אנונימי, טלפון חדש או התקנה מחדש פותחים חשבון חדש; רכישות אפשר לשחזר באפשרות השחזור של החנות.</p>
+
+    <h2>3. פרסומות</h2>
+    <p><bdi>RouteBots</bdi> מציג פרסומות של <strong><bdi>Google AdMob</bdi></strong> (<bdi>Google Mobile Ads SDK</bdi>):
+      סרטוני רשות שבוחרים לצפות בהם תמורת רמז, בונוס או משלוח אספקה חינמי, ופרסומות בין חלק מהשלבים (לא תופיענה אם רכשתם הסרת פרסומות). כדי להציג ולמדוד פרסומות,
+      <bdi>Google</bdi> עשויה לאסוף מזהי מכשיר (מזהים ברמת האפליקציה או המפתח; ב-iOS את מזהה הפרסום רק אם אישרתם מעקב,
+      ו-<bdi>RouteBots</bdi> לעולם לא מבקש זאת), מיקום משוער לפי כתובת ה-IP, אינטראקציות עם פרסומות ונתוני ביצועים וקריסות
+      של ה-SDK שלה. באזורים שבהם הדבר נדרש (למשל האיחוד האירופי, בריטניה ושווייץ, ומדינות בארה"ב עם חוקי פרטיות) תתבקשו
+      בטופס ההסכמה של <bdi>Google</bdi> לפני פרסומות מותאמות אישית, ואפשר לשנות את הבחירה בכל עת ב-<bdi>Settings ← PRIVACY
+      CHOICES</bdi>. בלי הסכמה ייתכן שתראו פרסומות לא מותאמות. מדיניות <bdi>Google</bdi>:
       <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
-    <h2>3. בלי חשבון, בלי שרת, בלי אנליטיקה</h2>
-    <p><bdi>RouteBots</bdi> לא שולח את ההתקדמות או המשחק שלכם אלינו או לאף אחד אחר. אין בו כלי אנליטיקה או דיווח
-      קריסות, ואין בו רכישות.</p>
+    <h2>4. סטטיסטיקת שימוש</h2>
+    <p>אנחנו משתמשים ב-<strong><bdi>Aptabase</bdi></strong>, שירות אנליטיקה ששומר על פרטיות, כדי לספור אירועים אנונימיים
+      כמו שלבים שהתחילו והסתיימו, ביקורים בחנות, פרסים שנתבעו ותוצאות רכישה, יחד עם גרסת האפליקציה, מערכת ההפעלה, השפה
+      והמדינה המשוערת. אין בו מזהי פרסום ואין שמות, ואנחנו משתמשים בו רק במקומות שבהם כללי ההסכמה של האזור מאפשרים.</p>
 
-    <h2>4. תזכורות</h2>
-    <p>אם הפעלתם תזכורות, המשחק מתזמן התראות מקומיות בטלפון. שום דבר לא יוצא מהמכשיר.</p>
+    <h2>5. רכישות בתוך האפליקציה</h2>
+    <p>הרכישות מעובדות על ידי <bdi>Apple</bdi> (או <bdi>Google</bdi> באנדרואיד). אנחנו לא רואים את פרטי התשלום. השרת שלנו
+      מקבל את העסקה החתומה של החנות כדי לאמת אותה, ורושם את הפריט בחשבון האנונימי כך שהוא יינתן פעם אחת ואפשר יהיה
+      לשחזר אותו.</p>
 
-    <h2>5. תוכנית הבדיקות</h2>
+    <h2>6. המשחקים האחרים שלנו</h2>
+    <p>מסך ההגדרות מציג רשימה של המשחקים האחרים של <bdi>DoublePixel</bdi>, שיורדת יחד עם הסמלים מהאתר שלנו
+      (<bdi>doublepixel-studio.github.io</bdi>, שמתארח ב-<bdi>GitHub</bdi>). הבקשה לא כוללת שום מידע עליכם; כמו בכל אתר,
+      שירות האירוח רואה את כתובת ה-IP שלכם כדי לענות.</p>
+
+    <h2>7. תזכורות</h2>
+    <p>אם הפעלתם תזכורות, המשחק מתזמן התראות מקומיות בטלפון (שום דבר לא יוצא מהמכשיר בשבילן). לתזכורת על הפרס היומי הוא
+      גם רושם את הטלפון להתראות פוש: אסימון הפוש של הטלפון (שמנפיקות <bdi>Apple</bdi> ו-<bdi>Firebase Cloud Messaging</bdi>),
+      מספר התקנה אקראי, אזור הזמן, שעות השקט והאם התזכורות מופעלות נשמרים עם החשבון האנונימי, כדי שהשרת שלנו ישלח לכל
+      היותר תזכורת אחת ביום כשמחכה פרס. כיבוי התזכורות במסך ההגדרות, או כיבוי ההתראות בהגדרות הטלפון, מפסיק אותן;
+      האסימון נמחק כשהוא מפסיק לעבוד או יחד עם החשבון.</p>
+
+    <h2>8. שמירה ומחיקה של המידע</h2>
+    <p>אנחנו שומרים את החשבון האנונימי ואת המידע שלו כל עוד אתם משחקים. כדי למחוק אותו, שלחו לנו במייל את מזהה השחקן
+      שמופיע בתחתית מסך ההגדרות; נמחק את החשבון ואת נתוני המשחק תוך 30 יום, למעט רשומות שהחוק מחייב לשמור (למשל של
+      רכישות). מחיקת המשחק מוחקת את המידע שבטלפון.</p>
+
+    <h2>9. תוכנית הבדיקות</h2>
     <p>אם הצטרפתם לבדיקה של <bdi>RouteBots</bdi> דרך <bdi>Google Play</bdi> או <bdi>TestFlight</bdi>, ההרשמה מנוהלת על ידי
-      <bdi>Google</bdi> או <bdi>Apple</bdi> לפי המדיניות שלהן; אנחנו רואים רק את מה שהחנות מציגה למפתחים על בודקים. משוב
-      ששלחתם לנו משמש רק כדי לענות לכם ולתקן את המשחק, ואפשר לבקש למחוק אותו בכל עת.</p>
+      <bdi>Google</bdi> או <bdi>Apple</bdi> לפי המדיניות שלהן. משוב ששלחתם לנו משמש רק כדי לענות לכם ולתקן את המשחק.</p>
 
-    <h2>6. ילדים</h2>
-    <p><bdi>RouteBots</bdi> הוא משחק לקהל הרחב, לא מיועד לילדים. הוא לעולם לא מבקש שם, מייל, אנשי קשר או מיקום.</p>
+    <h2>10. ילדים</h2>
+    <p><bdi>RouteBots</bdi> הוא משחק לקהל הרחב, לא מיועד לילדים. הוא לעולם לא מבקש שם, מייל, אנשי קשר או מיקום מדויק.</p>
 
-    <h2>7. שינויים במדיניות</h2>
-    <p>לפני שגרסה תוסיף פרסומות אמיתיות, אנליטיקה, חשבונות, רכישות או תכונות מקוונות, נעדכן את המדיניות ונשנה את
-      התאריך למעלה.</p>
+    <h2>11. שינויים במדיניות</h2>
+    <p>אם גרסה משנה את מה שהמשחק אוסף, נעדכן קודם את המדיניות ואת התאריך למעלה.</p>
 
-    <h2>8. יצירת קשר</h2>
-    <p><bdi>DoublePixel Studio</bdi> (בר שגיב) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a></p>
+    <h2>12. יצירת קשר</h2>
+    <p><bdi>DoublePixel Studio</bdi> (בר שגיב) — <a href="mailto:doublepixel26@gmail.com">doublepixel26@gmail.com</a> ·
+      <a href="./#he">התמיכה של <bdi>RouteBots</bdi></a></p>
   </div>
 </div>
 
