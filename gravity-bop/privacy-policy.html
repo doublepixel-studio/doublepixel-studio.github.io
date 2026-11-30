@@ -36,7 +36,7 @@
 <div class="card" id="en" lang="en" dir="ltr">
   <div class="hero">
     <h1>Privacy Policy</h1>
-    <div class="sub">Gravity Bop · DoublePixel · Last updated 16 November 2026</div>
+    <div class="sub">Gravity Bop · DoublePixel · Last updated 1 December 2026</div>
     <div class="switch"><a href="#he">עברית ↓</a></div>
   </div>
   <div class="body">
@@ -54,7 +54,8 @@
         Store)</strong>, which have the same features. Android test builds distributed through Google Play before
         version 1.0.0 (4) work offline: they have no ads, no purchases, no analytics and no online features, and they
         send nothing to us. For them, only sections 1, 14, 15, 16 and 18 and the crash-statistics paragraph of section 7
-        apply.</p>
+        apply. Version 1.1.0 adds analytics (Google Analytics for Firebase, section 7) and optional announcements
+        (Firebase Cloud Messaging, section 8); versions 1.0.x send no analytics.</p>
     </div>
 
     <div class="note">
@@ -68,8 +69,10 @@
           may use the advertising ID, which you can reset or delete in your phone's settings.</li>
         <li>Purchases go through Apple or Google Play, and our server checks each one with the store. We never see your
           card.</li>
-        <li>The current versions send no analytics. If we turn analytics on, they will be anonymous (Aptabase) and not
-          linked to your account.</li>
+        <li>From version 1.1.0, the Game uses Google Analytics for Firebase to see how it is played. In the EEA, the UK
+          and Switzerland it runs only if you consent. We never use it for advertising; section 6 explains what Google's
+          ad SDK may receive while it runs.</li>
+        <li>Notifications are off until you turn them on, and you can turn them off at any time.</li>
         <li>We do not sell your data.</li>
         <li>Settings &rarr; DELETE ONLINE ACCOUNT deletes your online data.</li>
       </ul>
@@ -139,26 +142,55 @@
       <li>The Game never asks for permission to use your location, so neither the Game nor Google's ad SDK can read
         your phone's precise (GPS) location. The only location involved is the approximate one Google may estimate
         from your IP address, described above.</li>
+      <li>While analytics is running (section 7), Google's ad SDK can read the Game's analytics app-instance
+        identifier (a random identifier for this installation of the Game) and send it with ad requests to Google,
+        together with the Game's Firebase app identifier. Google describes its use of information from apps in the
+        page linked above. When analytics is not allowed, the Game does not start Google Analytics for Firebase and
+        this identifier is not sent; if you withdraw consent, the identifier is erased.</li>
     </ul>
 
     <h2>7. Analytics and crash reports</h2>
-    <p>The current versions of the Game send no analytics. If we turn analytics on in a later version, the Game will
-      use <strong>Aptabase</strong>, privacy-first analytics, to understand how the Game is played. It
-      receives anonymous gameplay events (for example a level started or completed, a screen used, an error as a short
-      code), the app version, your phone's operating system and its version, the language setting, and a random
-      session id that changes after an hour without play. It receives no device or advertising identifiers and no
-      personal data, and it is not linked to your online account. Aptabase's server works out your country and
-      region from your IP address and uses the IP address, with a key that changes every day, to count daily players
-      anonymously; it does not store your IP address. Aptabase keeps this analytics data for up to five years.</p>
+    <p>Versions 1.0.x of the Game send no analytics. From version 1.1.0, the Game uses <strong>Google Analytics for
+      Firebase</strong> (Google) to understand how the Game is played and to improve it.</p>
+    <ul>
+      <li><strong>When it runs:</strong> in the EEA, the UK and Switzerland, only if you consent in Google's consent
+        message (to storing information on your device, measuring content performance and developing and improving
+        services, with Google as a vendor). Consent to ads alone does not turn analytics on. In other regions analytics
+        runs, based on our legitimate interest; if you do not want it, you can contact us or uninstall the Game.</li>
+      <li><strong>What it receives:</strong> a random app-instance identifier created for this installation of the Game,
+        game events (for example a mode chosen, a level started, completed or failed, a World unlocked, a goal
+        completed, the Shop opened, a purchase (product name, price and currency), a reward video completed, a Daily Gift claimed, an
+        error as a short code), the app version, your device model, its operating system and version, the language
+        setting, and the approximate location (country, region, city) Google derives from your IP address. It receives
+        no name, email address or phone number and no advertising identifier (IDFA or Android advertising ID), and it
+        is not linked to your online account.</li>
+      <li><strong>Not for advertising:</strong> the Game tells Firebase that analytics data may not be used for ads
+        (ad storage, ad user data and ad personalization are always off), and the Game's analytics is not linked to
+        Google Ads or AdMob. Section 6 describes the one identifier Google's ad SDK may read while analytics runs.</li>
+      <li><strong>Withdrawing:</strong> where consent applies, <strong>Settings &rarr; AD PRIVACY</strong> lets you
+        change your choice at any time. Withdrawing stops collection at once and deletes the analytics identifiers on
+        your device.</li>
+      <li><strong>How long:</strong> Google keeps event-level analytics data for two months; reports that only count
+        totals may be kept longer. Google processes this data for us under its data processing terms
+        (<a href="https://support.google.com/analytics/answer/6004245">Google Analytics data safeguards</a>).</li>
+    </ul>
     <p>If you allowed your phone to share diagnostics with app developers, Apple or Google Play may also give us
       anonymous, aggregated crash and performance statistics under their own policies.</p>
 
     <h2>8. Notifications</h2>
-    <p>The Game sends reminders (for example, that your Daily Gift is ready) only after you say yes in the Game and in
-      your phone's system prompt. Reminders are scheduled on your device. Where server reminders are enabled, a push
-      token (Apple Push Notification service, through Firebase Cloud Messaging) is stored linked to your anonymous
-      account; you get at most one reminder a day, and none in quiet hours. You can turn reminders off in the Game's
-      Settings or in your phone's settings.</p>
+    <p>Notifications are off until you turn them on in the Game (<strong>Settings &rarr; NOTIFICATIONS</strong>) and
+      allow them in your phone's system prompt. You can turn them off at any time in the same place or in your phone's
+      settings.</p>
+    <ul>
+      <li><strong>A reminder on your phone:</strong> if you have not played for two days, one reminder scheduled on your
+        device; it is cancelled when you come back. Nothing about it is sent to us.</li>
+      <li><strong>Announcements (from version 1.1.0):</strong> we may send occasional announcements about the Game
+        through <strong>Firebase Cloud Messaging</strong> (Google; on iPhone through Apple Push Notification service).
+        For this, Firebase gives your installation a messaging token and subscribes it to Gravity Bop's announcement
+        topics; Google holds the token to deliver them. We do not store the token on our server and do not link it to
+        your online account. Turning notifications off unsubscribes your device, so no announcement reaches it.</li>
+      <li>Notifications do not depend on analytics: allowing or refusing analytics does not change them.</li>
+    </ul>
 
     <h2>9. Why we use it</h2>
     <ul>
@@ -168,15 +200,17 @@
         rate limits, purchase records): our legitimate interest.</li>
       <li>To show ads that keep the Game free: your consent where the law requires it; otherwise our legitimate
         interest.</li>
-      <li>If analytics are turned on, to improve the Game with anonymous analytics: our legitimate interest.</li>
+      <li>To understand and improve the Game with analytics (version 1.1.0 and later): your consent in the EEA, the UK
+        and Switzerland; elsewhere our legitimate interest.</li>
+      <li>To send the notifications you turned on: your consent, which you can withdraw at any time.</li>
     </ul>
 
     <h2>10. Who receives it</h2>
     <p>We share information only with the services that run the Game for us: <strong>Google</strong> (Firebase
-      Authentication, Google Cloud and Firebase servers, Firebase Cloud Messaging, AdMob and its consent tool, Google
-      Play, Google Play Billing and the Google Play Developer API), <strong>Apple</strong> (App Store, In-App
-      Purchase, App Store Server Notifications, Apple Push Notification service) and, if analytics are turned on,
-      <strong>Aptabase</strong> (analytics). Other players see your generated display name and your
+      Authentication, Google Cloud and Firebase servers, Google Analytics for Firebase, Firebase Cloud Messaging, AdMob
+      and its consent tool, Google Play, Google Play Billing and the Google Play Developer API) and
+      <strong>Apple</strong> (App Store, In-App Purchase, App Store Server Notifications, Apple Push Notification
+      service). Other players see your generated display name and your
       leaderboard results. We may also disclose information when the law requires it. <strong>We do not sell your
       data</strong>, and we do not track you across other companies' apps or websites. Their own policies:</p>
     <ul>
@@ -184,11 +218,10 @@
       <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
       <li><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
       <li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
-      <li><a href="https://aptabase.com/">Aptabase</a></li>
     </ul>
 
     <h2>11. Where it is stored</h2>
-    <p>Our server's data is stored in Google Cloud's me-west1 region (Tel Aviv, Israel). Google, Apple and Aptabase may
+    <p>Our server's data is stored in Google Cloud's me-west1 region (Tel Aviv, Israel). Google and Apple may
       process data in other countries under their own data-protection terms. We run the Game from Israel.</p>
 
     <h2>12. How long we keep it</h2>
@@ -198,6 +231,8 @@
         Accepted run records are deleted after 30 days.</li>
       <li><strong>Purchase records:</strong> kept after your account is deleted, without any link to you, for refunds
         and to prevent the same purchase from being used twice.</li>
+      <li><strong>Analytics (version 1.1.0 and later):</strong> Google keeps event-level data for two months
+        (section 7).</li>
       <li>If you uninstall the Game without deleting your online account first, the Game can no longer reach that
         account and its data stays on our server. You can ask us by email, but because the account has no name or
         email, we may not be able to find it. Please delete your online account in the Game before uninstalling.</li>
@@ -249,7 +284,7 @@
 <div class="card" id="he" lang="he" dir="rtl">
   <div class="hero">
     <h1>מדיניות פרטיות</h1>
-    <div class="sub"><bdi>Gravity Bop</bdi> · <bdi>DoublePixel</bdi> · עודכן לאחרונה ב-16 בנובמבר 2026</div>
+    <div class="sub"><bdi>Gravity Bop</bdi> · <bdi>DoublePixel</bdi> · עודכן לאחרונה ב-1 בדצמבר 2026</div>
     <div class="switch"><a href="#en">English ↑</a></div>
   </div>
   <div class="body">
@@ -266,7 +301,8 @@
         וב<strong>אייפון (<bdi>App Store</bdi>)</strong>, שיש בהן אותן תכונות. גרסאות בדיקה לאנדרואיד שהופצו דרך
         <bdi>Google Play</bdi> לפני גרסה <bdi>1.0.0 (4)</bdi> עובדות בלי אינטרנט: אין בהן פרסומות, רכישות, אנליטיקה או
         תכונות מקוונות, והן לא שולחות לנו שום דבר. לגביהן חלים רק סעיפים 1, 14, 15, 16 ו-18 והפסקה על סטטיסטיקות
-        הקריסה בסעיף 7.</p>
+        הקריסה בסעיף 7. גרסה <bdi>1.1.0</bdi> מוסיפה אנליטיקה (<bdi>Google Analytics for Firebase</bdi>, סעיף 7)
+        והודעות לבחירתכם (<bdi>Firebase Cloud Messaging</bdi>, סעיף 8); גרסאות <bdi>1.0.x</bdi> לא שולחות אנליטיקה.</p>
     </div>
 
     <div class="note">
@@ -280,8 +316,10 @@
           ערכת הפרסום של <bdi>Google</bdi> עשויה להשתמש במזהה הפרסום, שאפשר לאפס או למחוק בהגדרות הטלפון.</li>
         <li>הרכישות עוברות דרך <bdi>Apple</bdi> או <bdi>Google Play</bdi>, והשרת שלנו בודק כל אחת מהן מול החנות. אנחנו
           אף פעם לא רואים את הכרטיס שלכם.</li>
-        <li>הגרסאות הנוכחיות לא שולחות אנליטיקה. אם נפעיל אנליטיקה, היא תהיה אנונימית (<bdi>Aptabase</bdi>) ולא
-          מקושרת לחשבון שלכם.</li>
+        <li>מגרסה <bdi>1.1.0</bdi> המשחק משתמש ב-<bdi>Google Analytics for Firebase</bdi> כדי להבין איך משחקים בו.
+          באיחוד האירופי ובאזור הכלכלי האירופי, בבריטניה ובשווייץ היא פועלת רק אם הסכמתם. אנחנו אף פעם לא משתמשים בה
+          לפרסום; סעיף 6 מסביר מה ערכת הפרסום של <bdi>Google</bdi> עשויה לקבל בזמן שהיא פועלת.</li>
+        <li>ההתראות כבויות עד שתפעילו אותן, ואפשר לכבות אותן בכל עת.</li>
         <li>אנחנו לא מוכרים את המידע שלכם.</li>
         <li><bdi>Settings</bdi> &larr; <bdi>DELETE ONLINE ACCOUNT</bdi> מוחק את המידע המקוון שלכם.</li>
       </ul>
@@ -351,25 +389,55 @@
       <li>המשחק אף פעם לא מבקש הרשאה להשתמש במיקום שלכם, ולכן לא המשחק ולא ערכת הפרסום של <bdi>Google</bdi> יכולים
         לקרוא את המיקום המדויק (<bdi>GPS</bdi>) של הטלפון. המיקום היחיד שמעורב הוא המיקום המשוער ש-<bdi>Google</bdi>
         עשויה להעריך לפי כתובת ה-<bdi>IP</bdi>, כמתואר למעלה.</li>
+      <li>בזמן שהאנליטיקה פועלת (סעיף 7), ערכת הפרסום של <bdi>Google</bdi> יכולה לקרוא את מזהה מופע האפליקציה של
+        האנליטיקה (מזהה אקראי של ההתקנה הזו של המשחק) ולשלוח אותו ל-<bdi>Google</bdi> עם בקשות פרסום, יחד עם מזהה
+        האפליקציה של המשחק ב-<bdi>Firebase</bdi>. <bdi>Google</bdi> מתארת את השימוש שלה במידע מאפליקציות בדף שמקושר
+        למעלה. כשהאנליטיקה לא מותרת, המשחק לא מפעיל את <bdi>Google Analytics for Firebase</bdi> והמזהה הזה לא נשלח;
+        אם תבטלו את ההסכמה, המזהה נמחק.</li>
     </ul>
 
     <h2>7. אנליטיקה ודיווחי קריסה</h2>
-    <p>הגרסאות הנוכחיות של המשחק לא שולחות אנליטיקה. אם נפעיל אנליטיקה בגרסה עתידית, המשחק ישתמש
-      ב-<strong><bdi>Aptabase</bdi></strong>, אנליטיקה ששמה את הפרטיות במקום הראשון, כדי להבין איך
-      משחקים בו. הוא מקבל אירועי משחק אנונימיים (למשל שלב שהתחיל או הושלם, מסך שהיה בשימוש, שגיאה כקוד קצר), את גרסת
-      האפליקציה, את מערכת ההפעלה של הטלפון ואת הגרסה שלה, את הגדרת השפה, ומזהה סשן אקראי שמתחלף אחרי שעה בלי משחק. הוא
-      לא מקבל מזהי מכשיר או פרסום ולא מידע אישי, והוא לא מקושר לחשבון המקוון שלכם. השרת של <bdi>Aptabase</bdi> מסיק
-      את המדינה והאזור שלכם מכתובת ה-<bdi>IP</bdi>, ומשתמש בכתובת, יחד עם מפתח שמתחלף כל יום, כדי לספור שחקנים יומיים
-      באופן אנונימי; הוא לא שומר את כתובת ה-<bdi>IP</bdi>. <bdi>Aptabase</bdi> שומרת את נתוני האנליטיקה האלה עד חמש
-      שנים.</p>
+    <p>גרסאות <bdi>1.0.x</bdi> של המשחק לא שולחות אנליטיקה. מגרסה <bdi>1.1.0</bdi> המשחק משתמש
+      ב-<strong><bdi>Google Analytics for Firebase</bdi></strong> (<bdi>Google</bdi>) כדי להבין איך משחקים בו ולשפר
+      אותו.</p>
+    <ul>
+      <li><strong>מתי היא פועלת:</strong> באיחוד האירופי ובאזור הכלכלי האירופי, בבריטניה ובשווייץ, רק אם הסכמתם בהודעת
+        ההסכמה של <bdi>Google</bdi> (לשמירת מידע במכשיר, למדידת ביצועי תוכן ולפיתוח ושיפור שירותים, עם
+        <bdi>Google</bdi> כספק). הסכמה לפרסומות בלבד לא מפעילה את האנליטיקה. באזורים אחרים האנליטיקה פועלת, על בסיס
+        האינטרס הלגיטימי שלנו; אם אינכם רוצים בה, אפשר לפנות אלינו או להסיר את המשחק.</li>
+      <li><strong>מה היא מקבלת:</strong> מזהה מופע אפליקציה אקראי שנוצר להתקנה הזו של המשחק, אירועי משחק (למשל בחירת
+        מצב, שלב שהתחיל, הושלם או נכשל, עולם שנפתח, יעד שהושלם, פתיחת החנות, רכישה (שם המוצר, מחיר ומטבע), סרטון פרס שהושלם,
+        מתנה יומית שנאספה, שגיאה כקוד קצר), את גרסת האפליקציה, את דגם המכשיר, את מערכת ההפעלה שלו ואת הגרסה שלה, את
+        הגדרת השפה, ואת המיקום המשוער (מדינה, אזור, עיר) ש-<bdi>Google</bdi> מסיקה מכתובת ה-<bdi>IP</bdi>. היא לא
+        מקבלת שם, כתובת אימייל או מספר טלפון ולא מזהה פרסום (<bdi>IDFA</bdi> או מזהה הפרסום של אנדרואיד), והיא לא
+        מקושרת לחשבון המקוון שלכם.</li>
+      <li><strong>לא לפרסום:</strong> המשחק מודיע ל-<bdi>Firebase</bdi> שאסור להשתמש בנתוני האנליטיקה לפרסומות (אחסון
+        פרסום, נתוני משתמש לפרסום והתאמה אישית של פרסומות כבויים תמיד), והאנליטיקה של המשחק לא מקושרת ל-<bdi>Google
+        Ads</bdi> או ל-<bdi>AdMob</bdi>. סעיף 6 מתאר את המזהה היחיד שערכת הפרסום של <bdi>Google</bdi> עשויה לקרוא בזמן
+        שהאנליטיקה פועלת.</li>
+      <li><strong>ביטול:</strong> במקומות שבהם נדרשת הסכמה, <strong><bdi>Settings</bdi> &larr; <bdi>AD
+        PRIVACY</bdi></strong> מאפשר לשנות את הבחירה בכל עת. ביטול ההסכמה עוצר את האיסוף מיד ומוחק את מזהי האנליטיקה
+        במכשיר.</li>
+      <li><strong>כמה זמן:</strong> <bdi>Google</bdi> שומרת נתוני אנליטיקה ברמת האירוע חודשיים; דוחות שסופרים רק
+        סיכומים עשויים להישמר יותר זמן. <bdi>Google</bdi> מעבדת את המידע הזה עבורנו לפי תנאי עיבוד הנתונים שלה (<a
+        href="https://support.google.com/analytics/answer/6004245">אמצעי ההגנה על נתונים ב-<bdi>Google Analytics</bdi></a>).</li>
+    </ul>
     <p>אם אישרתם בטלפון שיתוף נתוני אבחון עם מפתחי אפליקציות, ייתכן ש-<bdi>Apple</bdi> או <bdi>Google Play</bdi> יציגו
       לנו גם סטטיסטיקות קריסה וביצועים אנונימיות ומצטברות, לפי המדיניות שלהן.</p>
 
     <h2>8. התראות</h2>
-    <p>המשחק שולח תזכורות (למשל, שהמתנה היומית מחכה) רק אחרי שאמרתם כן במשחק ובבקשת המערכת של הטלפון. התזכורות
-      מתוזמנות במכשיר שלכם. במקומות שבהם תזכורות מהשרת מופעלות, אסימון התראות (<bdi>Apple Push Notification
-      service</bdi>, דרך <bdi>Firebase Cloud Messaging</bdi>) נשמר בקישור לחשבון האנונימי שלכם; תקבלו לכל היותר
-      תזכורת אחת ביום, ואף אחת בשעות השקט. אפשר לכבות את התזכורות בהגדרות של המשחק או בהגדרות הטלפון.</p>
+    <p>ההתראות כבויות עד שתפעילו אותן במשחק (<strong><bdi>Settings</bdi> &larr; <bdi>NOTIFICATIONS</bdi></strong>)
+      ותאשרו אותן בבקשת המערכת של הטלפון. אפשר לכבות אותן בכל עת באותו מקום או בהגדרות הטלפון.</p>
+    <ul>
+      <li><strong>תזכורת בטלפון:</strong> אם לא שיחקתם יומיים, תזכורת אחת שמתוזמנת במכשיר שלכם; היא מבוטלת כשאתם
+        חוזרים. שום דבר לגביה לא נשלח אלינו.</li>
+      <li><strong>הודעות (מגרסה <bdi>1.1.0</bdi>):</strong> ייתכן שנשלח מדי פעם הודעות על המשחק דרך <strong><bdi>Firebase
+        Cloud Messaging</bdi></strong> (<bdi>Google</bdi>; באייפון דרך <bdi>Apple Push Notification service</bdi>). לשם
+        כך <bdi>Firebase</bdi> נותן להתקנה שלכם אסימון הודעות ורושם אותו לנושאי ההודעות של <bdi>Gravity Bop</bdi>;
+        <bdi>Google</bdi> מחזיקה את האסימון כדי למסור אותן. אנחנו לא שומרים את האסימון בשרת שלנו ולא מקשרים אותו
+        לחשבון המקוון שלכם. כיבוי ההתראות מבטל את הרישום של המכשיר, כך שאף הודעה לא תגיע אליו.</li>
+      <li>ההתראות לא תלויות באנליטיקה: הסכמה לאנליטיקה או סירוב לה לא משנים אותן.</li>
+    </ul>
 
     <h2>9. למה אנחנו משתמשים במידע</h2>
     <ul>
@@ -379,16 +447,18 @@
         רשומות רכישה): האינטרס הלגיטימי שלנו.</li>
       <li>כדי להציג פרסומות שמשאירות את המשחק חינמי: הסכמתכם במקומות שבהם החוק דורש; אחרת, האינטרס הלגיטימי
         שלנו.</li>
-      <li>אם האנליטיקה מופעלת, כדי לשפר את המשחק בעזרת אנליטיקה אנונימית: האינטרס הלגיטימי שלנו.</li>
+      <li>כדי להבין ולשפר את המשחק בעזרת אנליטיקה (מגרסה <bdi>1.1.0</bdi>): הסכמתכם באיחוד האירופי ובאזור הכלכלי
+        האירופי, בבריטניה ובשווייץ; במקומות אחרים, האינטרס הלגיטימי שלנו.</li>
+      <li>כדי לשלוח את ההתראות שהפעלתם: הסכמתכם, שאפשר לבטל בכל עת.</li>
     </ul>
 
     <h2>10. מי מקבל את המידע</h2>
     <p>אנחנו משתפים מידע רק עם השירותים שמפעילים את המשחק עבורנו: <strong><bdi>Google</bdi></strong> (<bdi>Firebase
-      Authentication</bdi>, השרתים ב-<bdi>Google Cloud</bdi> וב-<bdi>Firebase</bdi>, <bdi>Firebase Cloud
-      Messaging</bdi>, <bdi>AdMob</bdi> וכלי ההסכמה שלה, <bdi>Google Play</bdi>, <bdi>Google Play Billing</bdi>
+      Authentication</bdi>, השרתים ב-<bdi>Google Cloud</bdi> וב-<bdi>Firebase</bdi>, <bdi>Google Analytics for
+      Firebase</bdi>, <bdi>Firebase Cloud Messaging</bdi>, <bdi>AdMob</bdi> וכלי ההסכמה שלה, <bdi>Google Play</bdi>, <bdi>Google Play Billing</bdi>
       ו-<bdi>Google Play Developer API</bdi>), <strong><bdi>Apple</bdi></strong> (<bdi>App Store</bdi>, <bdi>In-App
-      Purchase</bdi>, <bdi>App Store Server Notifications</bdi>, <bdi>Apple Push Notification service</bdi>)
-      ו-<strong><bdi>Aptabase</bdi></strong> (אנליטיקה, אם היא מופעלת). שחקנים אחרים רואים את שם התצוגה שנוצר עבורכם
+      Purchase</bdi>, <bdi>App Store Server Notifications</bdi>, <bdi>Apple Push Notification service</bdi>).
+      שחקנים אחרים רואים את שם התצוגה שנוצר עבורכם
       ואת התוצאות שלכם בטבלאות המובילים. ייתכן שנמסור מידע גם כשהחוק מחייב. <strong>אנחנו לא מוכרים את המידע
       שלכם</strong>, ואנחנו לא עוקבים אחריכם באפליקציות או באתרים של חברות אחרות. המדיניות שלהם:</p>
     <ul>
@@ -396,12 +466,11 @@
       <li><a href="https://policies.google.com/technologies/partner-sites">איך <bdi>Google</bdi> משתמשת במידע מאפליקציות שמשתמשות בשירותים שלה</a></li>
       <li><a href="https://firebase.google.com/support/privacy">פרטיות ואבטחה ב-<bdi>Firebase</bdi></a></li>
       <li><a href="https://www.apple.com/legal/privacy/">מדיניות הפרטיות של <bdi>Apple</bdi></a></li>
-      <li><a href="https://aptabase.com/"><bdi>Aptabase</bdi></a></li>
     </ul>
 
     <h2>11. איפה המידע נשמר</h2>
-    <p>המידע בשרת שלנו נשמר באזור <bdi>me-west1</bdi> של <bdi>Google Cloud</bdi> (תל אביב, ישראל). <bdi>Google</bdi>,
-      <bdi>Apple</bdi> ו-<bdi>Aptabase</bdi> עשויות לעבד מידע גם במדינות אחרות לפי תנאי הגנת המידע שלהן. אנחנו מפעילים
+    <p>המידע בשרת שלנו נשמר באזור <bdi>me-west1</bdi> של <bdi>Google Cloud</bdi> (תל אביב, ישראל). <bdi>Google</bdi>
+      ו-<bdi>Apple</bdi> עשויות לעבד מידע גם במדינות אחרות לפי תנאי הגנת המידע שלהן. אנחנו מפעילים
       את המשחק מישראל.</p>
 
     <h2>12. כמה זמן אנחנו שומרים</h2>
@@ -411,6 +480,8 @@
         שהתקבלו נמחקות אחרי 30 יום.</li>
       <li><strong>רשומות רכישה:</strong> נשמרות גם אחרי מחיקת החשבון, בלי שום קישור אליכם, לטיפול בהחזרים וכדי שלא
         יהיה אפשר להשתמש באותה רכישה פעמיים.</li>
+      <li><strong>אנליטיקה (מגרסה <bdi>1.1.0</bdi>):</strong> <bdi>Google</bdi> שומרת נתונים ברמת האירוע חודשיים
+        (סעיף 7).</li>
       <li>אם מסירים את המשחק בלי למחוק קודם את החשבון המקוון, המשחק כבר לא יכול להגיע לחשבון הזה, והמידע שלו נשאר
         בשרת שלנו. אפשר לפנות אלינו באימייל, אבל מכיוון שלחשבון אין שם או אימייל, ייתכן שלא נוכל למצוא אותו. לכן
         מחקו בבקשה את החשבון המקוון במשחק לפני שאתם מסירים אותו.</li>
